@@ -1,0 +1,4 @@
+pybamm>=25.0
+numpy
+pandas
+matplotlib
