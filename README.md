@@ -1,9 +1,6 @@
 # Plating-aware fast charging of Li-ion cells with a physics-based model
 
-A Python study of **model-based fast charging**: instead of following a fixed
-current profile (CC-CV) or an SOC/temperature lookup table, the charger
-controls the current from the cell's **internal electrochemical state**, keeping
-the anode away from the lithium-plating condition.
+A Python study of model-based fast charging: instead of following a fixed current profile (CC-CV) or an SOC/temperature lookup table, the charger controls the current from the cell's internal electrochemical state, keeping the anode away from the lithium-plating condition.
 
 Built with [PyBaMM](https://pybamm.org) (Doyle-Fuller-Newman model with
 lithium plating and lumped thermal dynamics), using the public `OKane2022`
@@ -13,17 +10,9 @@ parameter set (LG M50 21700, NMC811 / graphite-SiOx, 5 Ah).
 
 ## Why this problem
 
-Fast charging is limited by **lithium plating**. Above a certain current the
-anode surface potential falls below 0 V vs Li/Li+ near the separator, and metallic lithium
-deposits instead of intercalating. This causes capacity loss, resistance growth
-and, in the worst case, a safety risk. Plating risk depends on temperature, SOC
-and cell age. A fixed protocol has to be tuned conservatively for the worst
-case, or it plates when conditions are worse than expected (for example, a
-cold cell).
+Fast charging is limited by lithium plating, accelerating SEI growth, capacity fade, and thermal pre-conditioning systems that increase the cost and complexity of the systems. Above a certain current, the anode surface potential falls below 0 V vs Li/Li+ near the separator, and metallic lithium deposits instead of intercalating. This causes capacity loss, resistance growth and, in the worst case, a safety risk. Plating risk depends on temperature, SOC and cell age. A fixed protocol has to be tuned conservatively for the worst case, or it plates when conditions are worse than expected (for example, a cold cell).
 
-**Hypothesis:** if the charger regulates the anode potential directly, it can
-charge faster for the same amount of plating, or plate less in the same time,
-and it adapts to temperature without needing a lookup table.
+**Hypothesis:** if the charger regulates the anode potential directly, it can charge faster for the same amount of plating, or plate less in the same time, and it adapts to temperature without needing a lookup table.
 
 ## Method
 
