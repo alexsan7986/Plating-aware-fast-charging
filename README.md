@@ -123,8 +123,7 @@ results/                      outputs used in this README
 
 ## Author
 
-**Dr María Alexandra Sandoval Riofrío**, Chemical & Process Engineer (PhD,
-electrochemical energy storage). [Google Scholar](https://scholar.google.com/citations?user=eYOMuGMAAAAJ)
+**Dr Maria A. Sandoval**, Chemical & Process Engineer (PhD in advanced materials and electrochemical process engineering systems). [Google Scholar](https://scholar.google.com/citations?user=eYOMuGMAAAAJ)
 
 ## References
 
